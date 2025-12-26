@@ -1,0 +1,5 @@
+This is a introduction page.myself name,dept,scl name.
+This is a text page. 
+Artificial intelligence is a branch of computer science.
+It focuses on building smart machines capable of performing tasks that typically require human 
+intelligence.

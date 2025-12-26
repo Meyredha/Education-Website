@@ -1,0 +1,97 @@
+^^DAY-1
+Top Trending Class
+Concept
+*Arrays&Strings              Working with lists&text
+*Hashmap(Dictionary)         Fast Searching
+*Two Pointer                 Using two  fingers to scan
+*Slinding Window             Moving window over data
+*Recursion                   Function calling itself
+*Stack&Queue                 Plate stacking/ line system
+*Binary Search               Divide and conquer
+*Basic Dynamic Programmng    Reuse previous answers
+
+Basic needs:
+Loops(for,while)
+int,float,string,list,dictionaries
+variables
+if-else
+functions
+List(array):
+*Accessing elements
+*looping through list
+eg:
+nums[1,2,3]
+print(nums[0])
+leetcode
+*Running sum of array
+*Maximum Element
+FUNTCIONS
+Learn
+*Reusability
+*Parameters&return
+eg:
+def add(a,b):
+   return a+b
+
+****Algorithm****
+1.start
+2.Create an empty dictionary called nums
+3.Loop hrough the array from index0 to len(nums)-1
+[] [] [] [] [] 
+0   1  2  3  4 
+4.For each element nums[i],calculate the *required value*as: required=target-nums[i] 
+5.Check if required already exists in nums
+
+*if yes,return the indices:
+nums[required]=i
+
+**Time Complexity
+Time Complexity tells us how the runnng time of an algorithm grows as the input size increases.
+-> It does not measure actual seconds
+-> It measures numbers of operations
+
+day 2
+
+def fun(a, b=[]):
+  b.append(a)
+  return b
+print(fun(1))
+print(fun(2))
+
+print(bool("False"))
+
+print(5/2)
+print(5//2)
+
+print(list(range(1,5)))
+
+def test():
+print("Hi")
+print(test())
+
+print(0 and 10)
+print(10 and 0)
+
+for i in range(3):
+    pass
+print(i)
+
+t=(1)
+print(type(t))
+
+a=[1,2,3]
+b=a[:]
+b.append(4)
+print(a)
+
+print("5" + "5")
+print(5 + 5)
+
+print(None == False)
+
+
+
+
+
+
+

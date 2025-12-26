@@ -1,0 +1,6 @@
+Flask
+Flask-SQLAlchemy
+openai
+python-dotenv
+pytz
+pypandoc  # For converting DOCX/PDF to text (requires local setup: see note)
